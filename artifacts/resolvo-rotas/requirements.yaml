@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For smooth page transitions and beautiful staggered list animations"
+  "date-fns": "For formatting dates in Brazilian Portuguese (pt-BR)"
+  "uuid": "For generating unique IDs for local storage entities"
+  "clsx": "For conditional tailwind class merging"
+  "tailwind-merge": "For robust tailwind class merging"
+
+images:
+  - path: "artifacts/resolvo-rotas/public/images/hero-bg.png"
+    description: "Abstract minimal gradient mesh background in deep slate blue and crisp white, professional corporate SaaS aesthetic, very subtle and clean"
+    aspect_ratio: "16:9"
+  - path: "artifacts/resolvo-rotas/public/images/empty-routes.png"
+    description: "Minimal 3D illustration of a map pin floating over a clean white path, soft lighting, professional SaaS aesthetic, neutral colors"
+    aspect_ratio: "1:1"
+
+notes:
+  - The application is purely frontend-driven using localStorage for persistence.
+  - PWA capabilities (manifest.json, sw.js) are implemented for offline support.
+  - Route optimization uses a fallback pseudo-distance algorithm for V1 since real Maps APIs are not connected.
